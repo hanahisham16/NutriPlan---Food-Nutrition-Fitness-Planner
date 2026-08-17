@@ -1,0 +1,208 @@
+.category-icon-miscellaneous {
+  background: linear-gradient(135deg, #8c9cb3, #6f7889);
+}
+.category-icon-starter {
+  background: linear-gradient(135deg, #00d0c4, #00bcd6);
+}
+.category-icon-Chicken {
+  background: linear-gradient(135deg, #ffab00, #ff7600);
+}
+.category-icon-Dessert {
+  background: linear-gradient(135deg, #fc5ca7, #ff3268);
+}
+.category-icon-Lamb {
+  background: linear-gradient(135deg, #ff8c00, #fe9700);
+}
+.category-icon-beef {
+  background: linear-gradient(135deg, #ff5c65, #ff2f58);
+}
+.category-icon-Pasta {
+  background: linear-gradient(135deg, #fec100, #fea200);
+}
+.category-icon-Seafood {
+  background: linear-gradient(135deg, #00caf5, #1992ff);
+}
+.category-icon-Vegan {
+  background: linear-gradient(135deg, #00d289, #00cc63);
+}
+.category-icon-Vegetarian {
+  background: linear-gradient(135deg, #8ee300, #34d044);
+}
+.loading-state {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.meal-list-card {
+  height: 160px;
+  display: flex;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.meal-list-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+.meal-list-image {
+  width: 145px;
+  height: 200px;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.meal-list-card:hover .meal-list-image {
+  transform: scale(1.1);
+}
+.meal-list-card:hover h3 {
+  color: #009966;
+}
+.sidebar-btn.active {
+  background-color: #ecfdf5;
+  color: #059669;
+}
+.marg-card {
+  margin-block: 20px;
+}
+.marg-btn {
+  margin-bottom: 15px;
+}
+.empty-state {
+  text-align: center;
+  padding: 40px 0;
+}
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-circle i {
+  font-size: 30px;
+  color: #d1d5db;
+}
+.title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #4b5563;
+  margin: 0;
+}
+.description {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+.btn-green {
+  background-color: #10b981;
+}
+.btn-green:hover {
+  background-color: #059669;
+}
+.btn-blue {
+  background-color: #2563eb;
+}
+.btn-blue:hover {
+  background-color: #1d4ed8;
+}
+.category-fruits {
+  background: linear-gradient(135deg, #ff4d6d, #ff1744);
+}
+.category-vegetables {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+.category-breads {
+  background: linear-gradient(135deg, #f59e0b, #eab308);
+}
+.category-beverages {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+}
+.category-snacks {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+}
+.breakfast-cereals {
+  background: linear-gradient(135deg, #fe9800, #ff6b00);
+}
+
+.category-yogurts {
+  background: linear-gradient(135deg, #00b4dd, #0e63fa);
+}
+
+.category-biscuits {
+  background: linear-gradient(135deg, #dfc0aa, #a47f6b);
+}
+.category-chocolates {
+  background: linear-gradient(135deg, #775532, #492a20);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+}
+.Calories {
+  margin-top: 25px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+}
+.Other {
+  padding-bottom: 15px;
+}
+.Other-Nutrients {
+  padding-top: 15px;
+}
+@media (max-width: 1023px) {
+  #sidebar {
+    transform: translateX(-100%);
+  }
+
+  #sidebar.active {
+    transform: translateX(0);
+  }
+
+  #sidebar-overlay.active {
+    display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  #sidebar {
+    transform: translateX(0);
+  }
+
+  #sidebar-overlay {
+    display: none !important;
+  }
+}
+.load{
+    grid-column: 1 / -1;
+
+}
